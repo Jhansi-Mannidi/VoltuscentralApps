@@ -111,12 +111,18 @@
   border-left: 0;
   border-radius: 0 var(--radius-card) var(--radius-card) 0;
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
-  padding: 56px 28px 28px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  color: var(--text);
+}
+
+.login-body {
+  flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  overflow-y: auto;
-  color: var(--text);
 }
 
 .login-card h1 {
@@ -332,7 +338,7 @@
 }
 
 .legal {
-  margin-top: auto;
+  flex-shrink: 0;
   padding-top: var(--space-5);
   text-align: center;
   font-size: 12px;
@@ -412,11 +418,10 @@
   }
 
   .login-card {
-    padding: 40px 20px 24px;
+    padding: 28px 20px 24px;
     min-height: auto;
     border-radius: var(--radius-card);
     border-left: 1px solid var(--login-card-border);
-    justify-content: flex-start;
   }
 
   .login-stack {
@@ -438,7 +443,7 @@
   }
 
   .login-card {
-    padding: 40px 16px 18px;
+    padding: 24px 16px 18px;
     border-radius: 18px;
   }
 

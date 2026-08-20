@@ -170,6 +170,7 @@ export default function Login({ onSignedIn }) {
           initial="hidden"
           animate="show"
         >
+          <div className="login-body">
           <AnimatePresence mode="wait">
             <motion.h1 key={title} variants={fadeUp} initial="hidden" animate="show" exit={{ opacity: 0, y: -8 }}>
               {title}
@@ -376,6 +377,7 @@ export default function Login({ onSignedIn }) {
               )}
             </>
           ) : null}
+          </div>
           </div>
 
           <p className="legal">
